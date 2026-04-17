@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <title>Biblioteca Digital!</title>
+    </head>
+
+    <body> 
+
+        <header>
+            <div class="cabecalho">
+                <p> Sejam bem-vindos a biblioteca escolar digital!</p>
+
+            </div>
+            <div class="cabecalho2">
+                <h1>BIBLIOTECA DIGITAL</h1>
+                <p>ESCOLAR</p>
+            </div>
+            
+
+
+        </header>
+
+        <nav>
+            <div class="catalogo">
+                <a href="#item1">Requisitos Funcionais</a>
+                <a href="#item2">Requisitos Não Funcionais</a>
+                <a href="#item3">Requisitos Inversos</a>
+
+
+               
+            </div>
+
+        </nav>
+
+        <main>
+            <div class="container">
+                <div class="item1">
+                    <h1> REQUISITOS FUNCIONAIS</h1>
+                    <ul>
+                        <li>Busca e Recuperação Avançada: Permitir a busca por múltiplos campos 
+                        (título, autor, assunto, palavra-chave, ISBN) e a utilização de filtros para refinar resultados.</li>
+                        <li>Visualização e Leitura Online (Streaming): Capacidade de visualizar e-books, documentos e artigos diretamente no navegador ou aplicativo, sem a necessidade de download do arquivo.</li>
+                        <li>Gerenciamento de Acesso e Autenticação: Controle de acesso de usuários (login/senha) e gerenciamento de permissões baseadas em perfis (estudante, professor, administrador).</li>
+                        <li>Empréstimo Digital (Checkout): Funcionalidade para "emprestar" um e-book, permitindo o acesso por um tempo limitado e a devolução automática ao final do prazo.</li>
+                        <li>Gerenciamento de Acervo Digital (Catalogação): Funcionalidades para inserir, editar e organizar metadados de documentos digitais, incluindo a importação de registros em formatos padrões.</li>
+                        <li>Anotações e Destaques: Recursos interativos que permitem ao usuário sublinhar, adicionar notas e marcar páginas em documentos digitais.</li>
+                        <li>Relatórios de Uso e Estatísticas: Geração de relatórios automáticos sobre os títulos mais acessados, usuários ativos e tempo de leitura, essenciais para curadoria.</li>
+                        <li>Acessibilidade e Compatibilidade Multiplataforma: Acesso garantido através de diferentes dispositivos (computador, tablet, smartphone) e formatos (PDF, EPUB)</li>
+                    </ul>
+
+
+                </div>
+                <div class="item2">
+                    <h1>REQUISITOS NAO FUNCIONAIS</h1>
+                    <ul>
+                        <li>Disponibilidade (Uptime): O sistema deve estar disponível 24 horas por dia, 7 dias por semana (24/7), garantindo acesso ininterrupto ao acervo, com uma meta de disponibilidade de 99,9%.</li>
+                        <li>Desempenho e Tempo de Resposta: As buscas e pesquisas no acervo devem retornar resultados em menos de 2 segundos. O carregamento de documentos digitais (PDFs, e-books) deve ocorrer em tempo hábil, mesmo sob carga alta de usuários.</li>
+                        <li>Segurança e Acesso: O sistema deve garantir a proteção dos dados dos usuários e arquivos (criptografia). O acesso deve ser controlado por níveis de permissão (usuário final, bibliotecário, administrador).</li>
+                        <li>Usabilidade e Acessibilidade: A interface deve ser intuitiva e fácil de usar. O sistema deve estar em conformidade com padrões de acessibilidade (como W3C/WCAG) para permitir o uso por pessoas com deficiência.</li>
+                        <li>Escalabilidade: A infraestrutura do sistema deve ser capaz de suportar o crescimento do acervo (milhares de novos documentos) e um aumento no número de usuários simultâneos sem perda de desempenho.</li>
+                        <li>Confiabilidade e Backup: O sistema deve realizar backups automáticos e diários de todo o conteúdo e banco de dados, garantindo a integridade dos dados e um tempo rápido de recuperação em caso de falhas.</li>
+                        <li>Portabilidade/Compatibilidade: O sistema deve ser acessível através de diferentes navegadores (Chrome, Firefox, Safari, Edge) e ser responsivo, funcionando em dispositivos móveis (tablets e smartphones).</li>
+                        <li>Interoperabilidade: O sistema deve ser capaz de se integrar com outros sistemas, como serviços de autenticação institucional (LDAP/Active Directory) e padrões bibliotecários (protocolo OAI-PMH para compartilhamento de metadados).</li>
+                    </ul>
+
+                </div>
+                <div class="item3">
+                    <h1> REQUISITOS INVERSOS</h1>
+                    <ul>
+                        <li>Não permitir a exclusão definitiva: O sistema não deve permitir que usuários (incluindo bibliotecários) excluam permanentemente registros bibliográficos ou documentos digitais; o sistema deve apenas "arquivar" ou inativar o item para preservar o histórico.</li>
+                        <li>Não expor senhas: O sistema de autenticação nunca deve exibir ou armazenar senhas de usuários em texto simples no banco de dados, nem enviá-las por e-mail.</li>
+                        <li>Não permitir download de material restrito: O sistema não deve disponibilizar funcionalidades de download (salvar localmente) para documentos classificados como "apenas leitura online" devido a direitos autorais.</li>
+                        <li>Não permitir buscas idênticas duplicadas: A ferramenta de cadastro não deve permitir a criação de dois registros diferentes com o mesmo ISBN/DOI, evitando duplicidade na base de dados.</li>
+                        <li>Não aceitar formatos de arquivo proprietários: O sistema não deve aceitar o upload de documentos em formatos fechados ou proprietários que não garantam a preservação digital a longo prazo (ex: preferir PDF/A a formatos de editores de texto obscuros).</li>
+                    </ul>
+
+                </div>
+                
+
+            </div>
+        
+
+
+        </main>
+
+        <footer>
+            <div class="rodape">
+                <div class="aluno1">
+                    <p>Otavio</p>
+                </div>
+                <div class="aluno2">
+                    <p>Thaina</p>
+                </div>
+                <div class="aluno3">
+                    <p>Ana Beatriz</p>
+                </div>
+                <div class="aluno4">
+                    <p>Poliana</p>
+                </div>
+                <div class="aluno5">
+                    <p>Pedro</p>
+                </div>
+       
+
+            </div>
+        </footer>
+
+    </body>
+</html>
